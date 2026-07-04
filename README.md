@@ -549,6 +549,7 @@ sudo systemctl start ats-app
 sudo systemctl status ats-app
 ```
 
+
 ---
 
 ### Step 16 — Verify & Test
@@ -558,3 +559,7 @@ sudo systemctl status ats-app
 3. Open the ALB **DNS name** in your browser
 4. Fill in the form and generate a CV
 5. Paste a job description and check the match score
+
+
+
+---
